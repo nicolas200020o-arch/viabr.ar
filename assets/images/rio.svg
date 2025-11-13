@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="g2" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#00a8e8"/>
+      <stop offset="1" stop-color="#aee7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g2)"/>
+  <g transform="translate(0,120)">
+    <path d="M0 380 C120 230, 220 260, 340 360 C460 460, 600 260, 800 340 L800 500 L0 500 Z" fill="#2b9456"/>
+    <path d="M200 160 C240 120, 360 80, 420 160" stroke="#fff" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <text x="40" y="430" font-size="36" fill="#fff" font-family='Arial'>Cristo & Copacabana (illustración)</text>
+  </g>
+</svg>
